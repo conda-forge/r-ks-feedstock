@@ -3,7 +3,7 @@
 
 package:
   name: r-ks
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 95b540db5fd385ad2eca9c1d2914473eed74ba91bf59c85ef7debfbaadccb82d
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
